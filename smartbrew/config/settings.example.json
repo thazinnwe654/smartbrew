@@ -1,0 +1,22 @@
+{
+  "db": {
+    "host": "127.0.0.1",
+    "port": 3306,
+    "name": "smartbrew_db",
+    "user": "root",
+    "pass": ""
+  },
+  "app": {
+    "base_url": "/smartbrew",
+    "name": "SmartBrew AI",
+    "timezone": "Asia/Yangon"
+  },
+  "ai": {
+    "base_url": "http://127.0.0.1:8101",
+    "timeout_seconds": 2.5
+  },
+  "presenter_password": "change-me",
+  "loyalty": {
+    "mmk_per_point": 1000
+  }
+}

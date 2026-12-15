@@ -1,0 +1,14 @@
+# Local configuration with credentials
+smartbrew/config/settings.json
+
+# Python virtual environment and caches
+smartbrew/python/venv/
+smartbrew/python/__pycache__/
+*.pyc
+
+# Runtime logs
+smartbrew/storage/logs/*.log
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
